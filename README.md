@@ -18,3 +18,8 @@ git clone https://github.com/MaximBytecamp/sait-vizitka.git
 ```
 
 Перейдите в папку `sait-vizitka` и откройте файл `index.html` в браузере.
+
+
+## Проверка после клонирования
+
+Откройте `index.html` в браузере. На странице должен появиться заголовок «Привет, это моя страница».
